@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/travelScreen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/screen" />
+
+    <ImageView
+        android:id="@+id/travelForm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="7dp"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/form" />
+
+    <ImageView
+        android:id="@+id/travelBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="67dp"
+        app:srcCompat="@drawable/back_arrow" />
+
+    <TextView
+        android:id="@+id/travelTotSave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="150dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="TextView"
+        android:textColor="#281C7F"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/catTotalExpense"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="127dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Total Saving"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/travelNavBot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="2dp"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/bottom" />
+
+    <ImageView
+        android:id="@+id/home"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/home" />
+
+    <ImageView
+        android:id="@+id/analysis"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/analysis" />
+
+    <ImageView
+        android:id="@+id/transactions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="185dp"
+        android:layout_marginTop="855dp"
+        app:srcCompat="@drawable/transactions" />
+
+    <ImageView
+        android:id="@+id/category"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="840dp"
+        app:srcCompat="@drawable/bottom_category" />
+
+    <ImageView
+        android:id="@+id/profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="340dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/profile" />
+
+    <TextView
+        android:id="@+id/travelTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Travel"
+        android:textColor="#1B0E3E"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/travelNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="330dp"
+        android:layout_marginTop="60dp"
+        app:srcCompat="@drawable/notification" />
+
+    <ImageView
+        android:id="@+id/travelIncomeIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="130dp"
+        app:srcCompat="@drawable/income_icon" />
+
+    <ImageView
+        android:id="@+id/travelTopLine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="120dp"
+        app:srcCompat="@drawable/topline_vert" />
+
+    <TextView
+        android:id="@+id/travelTotalBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="127dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Total Balance"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/travelBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="150dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="TextView"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/travelExpenceIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="225dp"
+        android:layout_marginTop="130dp"
+        app:srcCompat="@drawable/expense_icon" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/travelRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:layout_marginTop="260dp"
+        android:layout_marginBottom="100dp"
+        android:layout_alignParentBottom="false"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:layout_centerHorizontal="true"
+        android:scrollbars="vertical" />
+
+    <Button
+        android:id="@+id/btnAddTravel"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="740dp"
+        android:background="@drawable/roundbtn1"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Add Saving"
+        android:textAllCaps="false"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/viewAllTravelButton"
+        android:layout_width="160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="215dp"
+        android:background="@drawable/roundbtn2"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="View All"
+        android:textAllCaps="false"
+        android:textColor="@color/text"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/calendarIconTravel"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginLeft="320dp"
+        android:layout_marginTop="215dp"
+        app:srcCompat="@drawable/calender" />
+
+</RelativeLayout>

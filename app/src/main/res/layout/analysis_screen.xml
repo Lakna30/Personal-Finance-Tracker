@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:id="@+id/analysisScreen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/screen" />
+
+    <ImageView
+        android:id="@+id/analysisForm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="7dp"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/form" />
+
+    <TextView
+        android:id="@+id/analysisTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Analysis"
+        android:textColor="#1B0E3E"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/analysisBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="67dp"
+        app:srcCompat="@drawable/back_arrow" />
+
+    <ImageView
+        android:id="@+id/homeNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="330dp"
+        android:layout_marginTop="60dp"
+        app:srcCompat="@drawable/notification" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="130dp"
+        app:srcCompat="@drawable/income_icon" />
+
+    <TextView
+        android:id="@+id/analysisTotBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="127dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Total Balance"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/analysisBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="150dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="TextView"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="120dp"
+        app:srcCompat="@drawable/topline_vert" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="225dp"
+        android:layout_marginTop="130dp"
+        app:srcCompat="@drawable/expense_icon" />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="127dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Total Expense"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/analysisTotEx"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="150dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="TextView"
+        android:textColor="#281C7F"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="200dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Text"
+        android:textColor="#F1FFF3"
+        android:textSize="20sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/homeNavBot"
+        android:layout_below="@id/text">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/textEx"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="50dp"
+                android:layout_marginTop="0dp"
+                android:fontFamily="@font/poppins_medium"
+                android:text="Text"
+                android:textColor="#F1FFF3"
+                android:textSize="8sp" />
+
+            <TextView
+                android:id="@+id/expenseSummary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="50dp"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/poppins_medium"
+                android:text="Summary of Expenses"
+                android:textColor="#1B0E3E"
+                android:textSize="20sp" />
+
+            <com.github.mikephil.charting.charts.PieChart
+                android:id="@+id/pieChart"
+                android:layout_width="match_parent"
+                android:layout_height="700dp"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/textEx"
+                android:background="@drawable/chart_background"
+                android:elevation="4dp"
+                android:visibility="visible" />
+
+            <TextView
+                android:id="@+id/expenseTrend"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="50dp"
+                android:layout_marginTop="20dp"
+                android:layout_below="@id/pieChart"
+                android:fontFamily="@font/poppins_medium"
+                android:text="Monthly Expense Trend"
+                android:textColor="#1B0E3E"
+                android:textSize="20sp" />
+
+            <com.github.mikephil.charting.charts.LineChart
+                android:id="@+id/lineChart"
+                android:layout_width="match_parent"
+                android:layout_height="400dp"
+                android:layout_below="@id/expenseTrend"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/chart_background"
+                android:elevation="4dp"
+                android:visibility="visible" />
+
+        </RelativeLayout>
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/homeNavBot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="2dp"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/bottom" />
+
+    <ImageView
+        android:id="@+id/bottomHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/home" />
+
+    <ImageView
+        android:id="@+id/analysis"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="115dp"
+        android:layout_marginTop="840dp"
+        app:srcCompat="@drawable/bottom_analysis" />
+
+    <ImageView
+        android:id="@+id/transactions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="200dp"
+        android:layout_marginTop="855dp"
+        app:srcCompat="@drawable/transactions" />
+
+    <ImageView
+        android:id="@+id/category"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="270dp"
+        android:layout_marginTop="855dp"
+        app:srcCompat="@drawable/category" />
+
+    <ImageView
+        android:id="@+id/profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="340dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/profile" />
+
+</RelativeLayout>

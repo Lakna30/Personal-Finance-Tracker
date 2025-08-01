@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/resetScreen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/screen" />
+
+    <ImageView
+        android:id="@+id/resetForm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/form" />
+
+    <EditText
+        android:id="@+id/editTextNewPW"
+        android:layout_width="330dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="330dp"
+        android:background="@drawable/round_edittext"
+        android:ems="10"
+        android:fontFamily="@font/poppins_medium"
+        android:hint="Enter New Password"
+        android:includeFontPadding="true"
+        android:inputType="textPassword"
+        android:paddingStart="20dp"
+        android:paddingEnd="10dp"
+        android:textColor="@android:color/system_accent2_800"
+        android:textColorHint="@android:color/system_neutral1_400" />
+
+    <TextView
+        android:id="@+id/textNewPW"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="290dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="New Password"
+        android:textColor="@android:color/system_accent2_800"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/textConfirmNPW"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="420dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Confirm New Password"
+        android:textColor="@android:color/system_accent2_800"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/confirmNewPW"
+        android:layout_width="330dp"
+        android:layout_height="45dp"
+        android:layout_marginLeft="40dp"
+        android:layout_marginTop="460dp"
+        android:background="@drawable/round_edittext"
+        android:ems="10"
+        android:fontFamily="@font/poppins_medium"
+        android:hint="Confirm Password"
+        android:includeFontPadding="true"
+        android:inputType="textPassword"
+        android:paddingStart="20dp"
+        android:paddingEnd="10dp"
+        android:textColor="@android:color/system_accent2_800"
+        android:textColorHint="@android:color/system_neutral1_400" />
+
+    <ImageView
+        android:id="@+id/resetPWBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="67dp"
+        app:srcCompat="@drawable/back_arrow" />
+
+    <TextView
+        android:id="@+id/resetTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Reset Password"
+        android:textColor="#1B0E3E"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="590dp"
+        android:background="@drawable/roundbtn1"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Reset Password"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/buttonCancel"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="660dp"
+        android:background="@drawable/roundbtn2"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Cancel"
+        android:textAllCaps="false"
+        android:textColor="@color/text"
+        android:textSize="20sp" />
+
+</RelativeLayout>

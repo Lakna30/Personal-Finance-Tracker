@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Finexa</string>
+
+    <string-array name="expense_category">
+        <item>Select the category</item>
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Medicine</item>
+        <item>Groceries</item>
+        <item>Rent</item>
+        <item>Gifts</item>
+        <item>Savings</item>
+        <item>Entertainment</item>
+    </string-array>
+
+    <string-array name="saving_category">
+        <item>Select the category</item>
+        <item>Travel</item>
+        <item>House</item>
+        <item>Car</item>
+    </string-array>
+
+    <string-array name="income_category">
+        <item>Select the category</item>
+        <item>Salary</item>
+        <item>Others</item>
+    </string-array>
+
+</resources>

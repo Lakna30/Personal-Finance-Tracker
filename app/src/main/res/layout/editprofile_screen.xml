@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/editProfileScreen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/screen" />
+
+    <ImageView
+        android:id="@+id/editProfileForm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0dp"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/form" />
+
+    <TextView
+        android:id="@+id/editProfileGender"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="675dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Gender"
+        android:textColor="@android:color/system_accent2_700"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/editProfilePhone"
+        android:layout_width="330dp"
+        android:layout_height="45dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="500dp"
+        android:background="@drawable/round_edittext"
+        android:ems="10"
+        android:fontFamily="@font/poppins_medium"
+        android:inputType="phone"
+        android:paddingStart="20dp"
+        android:paddingEnd="10dp"
+        android:textColor="@android:color/system_accent2_800" />
+
+    <TextView
+        android:id="@+id/editProfileEmailAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="360dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Email Address"
+        android:textColor="@android:color/system_accent2_700"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/profilePhone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="465dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Phone"
+        android:textColor="@android:color/system_accent2_700"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/editProfileName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="290dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text=""
+        android:textColor="@android:color/system_accent2_800"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/editProfileTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="80dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Edit My Profile"
+        android:textColor="#1B0E3E"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/profileBirth"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="570dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Date of Birth"
+        android:textColor="@android:color/system_accent2_700"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/profileEditBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="90dp"
+        app:srcCompat="@drawable/back_arrow" />
+
+    <ImageView
+        android:id="@+id/profileEditNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="330dp"
+        android:layout_marginTop="85dp"
+        app:srcCompat="@drawable/notification" />
+
+    <ImageView
+        android:id="@+id/profileEditPic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="150dp"
+        app:srcCompat="@drawable/profilepic" />
+
+    <ImageView
+        android:id="@+id/profileEditNavBot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/bottom" />
+
+    <ImageView
+        android:id="@+id/home"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/home" />
+
+    <ImageView
+        android:id="@+id/analysis"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/analysis" />
+
+    <ImageView
+        android:id="@+id/transactions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="185dp"
+        android:layout_marginTop="855dp"
+        app:srcCompat="@drawable/transactions" />
+
+    <ImageView
+        android:id="@+id/category"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="855dp"
+        app:srcCompat="@drawable/category" />
+
+    <ImageView
+        android:id="@+id/bottomProfile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="310dp"
+        android:layout_marginTop="840dp"
+        app:srcCompat="@drawable/bottom_profile" />
+
+    <Button
+        android:id="@+id/updateButton"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="755dp"
+        android:background="@drawable/roundbtn1"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Update Profile"
+        android:textAllCaps="false"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/editProfileEmail"
+        android:layout_width="330dp"
+        android:layout_height="45dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="395dp"
+        android:background="@drawable/round_edittext"
+        android:ems="10"
+        android:inputType="textEmailAddress"
+        android:paddingStart="20dp"
+        android:paddingEnd="10dp"
+        android:textColor="@android:color/system_accent2_800" />
+
+    <EditText
+        android:id="@+id/expenseDate"
+        android:layout_width="330dp"
+        android:layout_height="45dp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="605dp"
+        android:background="@drawable/round_edittext"
+        android:ems="10"
+        android:focusable="false"
+        android:clickable="true"
+        android:inputType="none"
+        android:paddingStart="20dp"
+        android:paddingEnd="10dp"
+        android:textColor="@android:color/system_accent2_800" />
+
+    <RadioGroup
+        android:id="@+id/genderRadioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="710dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/radioButton1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="50dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Male"
+            android:textColor="@android:color/system_accent2_500"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/radioButton2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="70dp"
+            android:fontFamily="@font/poppins_semibold"
+            android:text="Female"
+            android:textColor="@android:color/system_accent2_500"
+            android:textSize="16sp" />
+
+    </RadioGroup>
+
+</RelativeLayout>

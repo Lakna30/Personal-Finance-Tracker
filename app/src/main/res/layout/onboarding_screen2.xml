@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/onbrdScreen2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/screen" />
+
+    <TextView
+        android:id="@+id/onbrdTitle2"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="180dp"
+        android:text="Easy way to Track your  financial"
+        android:textAlignment="center"
+        android:textColor="#1B0E3E"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        tools:fontFamily="@font/poppins_semibold" />
+
+    <TextView
+        android:id="@+id/onbrdText2"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="300dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="All your financial activities will recorded and displayed clearly"
+        android:textAlignment="center"
+        android:textColor="#1B0E3E"
+        android:textSize="24sp" />
+
+    <ImageView
+        android:id="@+id/onbrdCircle2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="440dp"
+        app:srcCompat="@drawable/onbrd_circle" />
+
+    <ImageView
+        android:id="@+id/onbrdImg2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="400dp"
+        app:srcCompat="@drawable/onbrdimg2" />
+
+    <Button
+        android:id="@+id/onbrdBtn2"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="740dp"
+        android:background="@drawable/onbrd_btn"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Next"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp" />
+</RelativeLayout>

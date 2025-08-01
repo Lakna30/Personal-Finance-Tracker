@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/categoryScreen"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitXY"
+        app:srcCompat="@drawable/screen" />
+
+    <ImageView
+        android:id="@+id/categoryForm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="7dp"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/form" />
+
+    <ImageView
+        android:id="@+id/categoryBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="67dp"
+        app:srcCompat="@drawable/back_arrow" />
+
+    <TextView
+        android:id="@+id/textView19"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="320dp"
+        android:layout_marginTop="735dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="More"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="35dp"
+        android:layout_marginTop="735dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Savings"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView17"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="325dp"
+        android:layout_marginTop="545dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Gifts"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView16"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_marginTop="545dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Groceries"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView14"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="305dp"
+        android:layout_marginTop="355dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Medicine"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView13"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="355dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Food"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="735dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Entertainment"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="355dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Transport"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/categoryTotEx"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="150dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="TextView"
+        android:textColor="#281C7F"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/catTotalExpense"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="127dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Total Expense"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/categoryNavBot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="2dp"
+        android:scaleType="fitEnd"
+        app:srcCompat="@drawable/bottom" />
+
+    <ImageView
+        android:id="@+id/home"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/home" />
+
+    <ImageView
+        android:id="@+id/analysis"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="120dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/analysis" />
+
+    <ImageView
+        android:id="@+id/transactions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="185dp"
+        android:layout_marginTop="855dp"
+        app:srcCompat="@drawable/transactions" />
+
+    <ImageView
+        android:id="@+id/category"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="255dp"
+        android:layout_marginTop="840dp"
+        app:srcCompat="@drawable/bottom_category" />
+
+    <ImageView
+        android:id="@+id/profile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="340dp"
+        android:layout_marginTop="850dp"
+        app:srcCompat="@drawable/profile" />
+
+    <TextView
+        android:id="@+id/categoryTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:fontFamily="@font/poppins_semibold"
+        android:text="Categories"
+        android:textColor="#1B0E3E"
+        android:textSize="20sp" />
+
+    <ImageView
+        android:id="@+id/categoryNotify"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="330dp"
+        android:layout_marginTop="60dp"
+        app:srcCompat="@drawable/notification" />
+
+    <ImageView
+        android:id="@+id/cateIncomeIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="50dp"
+        android:layout_marginTop="130dp"
+        app:srcCompat="@drawable/income_icon" />
+
+    <ImageView
+        android:id="@+id/catTopLine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="120dp"
+        app:srcCompat="@drawable/topline_vert" />
+
+    <TextView
+        android:id="@+id/catTotalBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="127dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Total Balance"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/categoryBalance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="80dp"
+        android:layout_marginTop="150dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="TextView"
+        android:textColor="#1B0E3E"
+        android:textSize="16sp" />
+
+    <ImageView
+        android:id="@+id/catExpenceIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginLeft="225dp"
+        android:layout_marginTop="130dp"
+        app:srcCompat="@drawable/expense_icon" />
+
+    <TextView
+        android:id="@+id/textView15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="545dp"
+        android:fontFamily="@font/poppins_medium"
+        android:text="Rent"
+        android:textColor="#1B0E3E"
+        android:textSize="18sp" />
+
+    <ImageView
+        android:id="@+id/categoryFood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="250dp"
+        app:srcCompat="@drawable/cate_food" />
+
+    <ImageView
+        android:id="@+id/categoryTransport"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="250dp"
+        app:srcCompat="@drawable/cate_transport" />
+
+    <ImageView
+        android:id="@+id/categoryRent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="440dp"
+        app:srcCompat="@drawable/cate_rent" />
+
+    <ImageView
+        android:id="@+id/categoryEntertainment"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="630dp"
+        app:srcCompat="@drawable/cate_entertainment" />
+
+    <ImageView
+        android:id="@+id/categoryMedicine"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="290dp"
+        android:layout_marginTop="250dp"
+        app:srcCompat="@drawable/cate_medicine" />
+
+    <ImageView
+        android:id="@+id/categoryGroceries"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="440dp"
+        app:srcCompat="@drawable/cate_groceries" />
+
+    <ImageView
+        android:id="@+id/categoryGifts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="290dp"
+        android:layout_marginTop="440dp"
+        app:srcCompat="@drawable/cate_gifts" />
+
+    <ImageView
+        android:id="@+id/categorySavings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="630dp"
+        app:srcCompat="@drawable/cate_savings" />
+
+    <ImageView
+        android:id="@+id/categoryMore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="290dp"
+        android:layout_marginTop="630dp"
+        app:srcCompat="@drawable/cate_more" />
+
+</RelativeLayout>
